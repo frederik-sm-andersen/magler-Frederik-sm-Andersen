@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+
+
+body {}
+
+::backdrop {
+    backdrop-filter: blur(3px);
+}
+
+/* popover-open {
+    background-color: black;
+    opacity: 0.33;
+} */
+
+[popover]::backdrop {
+    background: rgb(0 0 0 / 0.7);
+    /* dim the page behind popover */
+}
