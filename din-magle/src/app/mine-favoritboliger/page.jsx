@@ -15,10 +15,10 @@ export default async function MineFavoriterBoliger() {
 
     return (
         <>
-            <UniBanner uniBannerText={"Mine favoritboliger"} />
+            <UniBanner uniBannerText={"Mine favoritboliger"} backgroundImage={"img"} />
 
             <BlockSection>
-                <ul>
+                <ul className="grid grid-rows-1 gap-4">
                     {favorits.data.map(favorit => (
                         <li key={favorit.id}>
                             <FavoritHouse favorit={favorit} backgroundColor={favorit.energylabel} />

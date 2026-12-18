@@ -37,7 +37,7 @@ export default function HouseCard({ house, backgroundColor, }) {
     return (
         <article>
             <div className=" relative">
-                <Image alt="a house" className="object-cover w-[540px] h-[225px]" src={`https://dinmaegler.up.railway.app/file-bucket${house.thumbnail.path}`} width={540} height={225} />
+                <Image alt="a house" className="object-cover w-135 h-56.25" src={`https://dinmaegler.up.railway.app/file-bucket${house.thumbnail.path}`} width={540} height={225} />
                 <div className="rounded-4xl absolute right-5 top-5 bg-white p-2">
                     <LikeButton houseId={house.id} />
                 </div>
@@ -47,7 +47,7 @@ export default function HouseCard({ house, backgroundColor, }) {
             <p className="p-4">{house.type} • Ejerudgift: {house.cost}</p>
             <div className="flex justify-between border-t-2 items-center border-[#d3dee8] p-10 ">
                 <div className="flex items-center gap-4">
-                    <p className={`${bgColor} h-[30px] w-[30px] self-center text-center text[20px] text-white`}>{house.energylabel}</p>
+                    <p className={`${bgColor} h-7.5 w-7.5 self-center text-center text[20px] text-white`}>{house.energylabel}</p>
                     <p>{`${house.rooms} værelser • ${house.livingspace} m²`}</p>
                 </div>
                 <p className="font-bold">{housePrice}</p>

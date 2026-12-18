@@ -21,11 +21,7 @@ export default function HouseInfo({ house, backgroundImage }) {
 
     let style;
 
-    if (backgroundImage === "img") {
-        style = { backgroundImage: ` url(/lokation-map.png)` };
-    } else {
-        style = { backgroundImage: `bg-white` }
-    }
+
 
     // console.log(house.images[1].path);
 
@@ -42,21 +38,21 @@ export default function HouseInfo({ house, backgroundImage }) {
                         <FaRegImage className="w-10 h-10 fill-[#7b7b7b]" />
                     </button>
                     <div id="popoverhouse" popover="auto" className="m-auto ">
-                        <Image className="h-[700px] " alt="house" src={`https://dinmaegler.up.railway.app/file-bucket${house.images[0].path}`} height={850} width={1620} />
+                        <Image className="h-175 " alt="house" src={`https://dinmaegler.up.railway.app/file-bucket${house.images[0].path}`} height={850} width={1620} />
                     </div>
 
                     <button popoverTarget="popoverplan">
                         <FaLayerGroup className="w-10 h-10 fill-[#7b7b7b]" />
                     </button>
                     <div id="popoverplan" popover="auto" className="m-auto ">
-                        <Image className="h-[700px] " alt="house plain" src={`https://dinmaegler.up.railway.app/file-bucket${house.floorplan.path}`} height={850} width={1620} />
+                        <Image className="h-175 " alt="house plain" src={`https://dinmaegler.up.railway.app/file-bucket${house.floorplan.path}`} height={850} width={1620} />
                     </div>
 
                     <button popoverTarget="popoverlokation">
                         <FaMapMarkerAlt className="w-10 h-10 fill-[#7b7b7b]" />
                     </button>
                     <div id="popoverlokation" popover="auto" className="m-auto ">
-                        <div style={style} className="h-[700px] " alt="house plain" height={850} width={1620} />
+                        <Image src="/lokation-map.png" className="h-175 " alt="house plain" height={850} width={1620} />
                     </div>
 
                     <FaRegHeart className="w-10 h-10 fill-[#7b7b7b]" />
@@ -95,7 +91,7 @@ export default function HouseInfo({ house, backgroundImage }) {
                 </div>
                 <div>
                     <h3 className="text-2xl font-medium pb-5">Ansvalig mægler </h3>
-                    <KontaktWorkerCard agent={agent} />
+                    <KontaktWorkerCard agent={agent} borderValue={"true"} />
                 </div>
             </div>
         </article>

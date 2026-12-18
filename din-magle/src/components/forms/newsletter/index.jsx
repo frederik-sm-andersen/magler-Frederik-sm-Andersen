@@ -11,7 +11,7 @@ export default function NewsLetter() {
         // console.log(formState);
     }, [formState])
     return (
-        <form action={formAction}>
+        <form className="flex gap-6 border p-4 border-[#d3dee8] bg-white" action={formAction}>
             <div>
                 <label htmlFor="">
                     <input type="text" name="email" placeholder="Indtast din email adresse" defaultValue={formState.email} />

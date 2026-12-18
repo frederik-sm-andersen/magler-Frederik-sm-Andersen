@@ -6,12 +6,15 @@ import Link from "next/link";
 import HouseCard from "../components/housecard";
 import { getAmountworkers } from "../data-access-layer/amountworkers";
 import WorkerCard from "../components/workercard";
+import HomeHeroBanner from "../components/homeherobanner";
+import KeepOpdate from "../components/keepopdate";
 
 const [houses, workers] = await Promise.all([getAmountHomes(), getAmountworkers()])
 
 export default function Home() {
   return (
     <>
+      <HomeHeroBanner backgroundImage={"img"} />
 
       <BlockSection>
         <h3 className="text-center font-medium text-2xl">Udvalgte Boliger</h3>
@@ -33,7 +36,7 @@ export default function Home() {
         </Link>
       </BlockSection>
 
-      <NewsletterBanner newsletterBannerText={"Tilmeld dig vores nyhedsbrev og hold dig opdateret på boligmarkedet"} />
+      <NewsletterBanner newsletterBannerText={"Tilmeld dig vores nyhedsbrev og hold dig opdateret på boligmarkedet"} backgroundImage={"home page"} />
       <BlockSection>
         <h3 className="text-center font-medium text-2xl">Mød vores engagerede medarbejdere</h3>
         <p className="text-center pb-5">Din Mægler er garant for altid veluddannet assistance i dit boligsalg. Kontakt en af vores medarbejdere.</p>
@@ -54,6 +57,11 @@ export default function Home() {
           </div>
         </Link>
       </BlockSection>
+
+
+
+      <KeepOpdate />
+
     </>
   );
 }

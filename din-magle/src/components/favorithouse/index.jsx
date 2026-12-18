@@ -42,24 +42,27 @@ export default function FavoritHouse({ favorit, backgroundColor }) {
     }
 
     return (
-        <article className="grid grid-cols-4 p-4 border border-[]">
-            <Image alt="a favorit" className="object-cover w-[282px] h-[137px]" src={`https://dinmaegler.up.railway.app/file-bucket${favorit.thumbnail.path}`} width={540} height={225} />
+        <article className="grid grid-cols-4 p-4 border border-[#d5e0ea] gap-10">
+            <Image alt="a favorit" className="object-cover w-70.5 h-34.25" src={`https://dinmaegler.up.railway.app/file-bucket${favorit.thumbnail.path}`} width={540} height={225} />
 
-            <div>
-                <h3 className="text-lg font-medium">{favorit.address1} {favorit.address2 && `• ${favorit.address2}`} </h3>
-                <p>{favorit.postalcode} {favorit.city} </p>
-                <p><span className="font-medium">{favorit.type}</span> • Ejerudgift: {favoritEjerudGift}</p>
+            <div className="">
+                <h3 className="text-lg font-medium pb-2">{favorit.address1} {favorit.address2 && `• ${favorit.address2}`} </h3>
+                <p className="">{favorit.postalcode} {favorit.city} </p>
+                <p className="flex pt-5"><span className="font-medium">{favorit.type}</span> • Ejerudgift: {favoritEjerudGift}</p>
             </div>
 
             <div className="flex items-start gap-6 ">
-                <p className={`${bgColor} h-[30px] w-[30px] self-center text-center text[20px] text-white self-start`}>{favorit.energylabel}</p>
+                <p className={`${bgColor} h-7.5 w-7.5  text-center text[20px] text-white self-start`}>{favorit.energylabel}</p>
                 <p>{`${favorit.rooms} værelser • ${favorit.livingspace} m²`}</p>
             </div>
 
-            <div>
-                <p>{favoritPrice}</p>
+            <div className="grid grid-cols-1">
+                <p className="flex justify-end font-medium">{favoritPrice}</p>
 
-                <button onClick={handleRemove}>Fjern fra favotitter</button>
+                <button
+                    onClick={handleRemove}
+                    className="bg-[#162a41] text-center  text-white "
+                >Fjern fra favotitter</button>
             </div>
         </article>
     )

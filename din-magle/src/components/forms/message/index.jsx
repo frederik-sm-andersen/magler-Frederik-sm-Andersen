@@ -20,7 +20,7 @@ export default function Message({ kontaktHeader, letter }) {
     }, [formState])
 
     return (
-        <form className="border p-4" action={formAction}>
+        <form className="border p-4 border-[#d3dee8]" action={formAction}>
             <h3>{kontaktHeader && kontaktHeader}</h3>
             <div className="grid grid-cols-2 gap-2">
                 <div className="py-1">

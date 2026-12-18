@@ -32,14 +32,17 @@ export default async function housesForSale() {
 
                 <ul className="grid grid-cols-2 gap-10">
                     {houses.data.map(house => (
-                        <Link key={house.slug} href={`/bolig/${house.slug}`}>
-                            <li >
-                                <HouseCard house={house} backgroundColor={house.energylabel} />
-                            </li>
-                        </Link>
+
+                        <li key={house.slug}>
+                            <HouseCard house={house} backgroundColor={house.energylabel} />
+                        </li>
+
                     ))}
                 </ul>
             </BlockSection>
         </>
     )
 }
+
+// <Link key={house.slug} href={`/bolig/${house.slug}`}>
+// </Link>

@@ -2,7 +2,7 @@
 
 import { useActionState, useState } from "react";
 import { FaRegHeart } from "react-icons/fa6";
-import likeAction from "./like-action";
+import { likeAction } from "./like-action";
 
 export default function LikeButton({ houseId, }) {
 
