@@ -1,6 +1,7 @@
 import { FaRegHeart, FaRegImage, FaLayerGroup, FaMapMarkerAlt } from "react-icons/fa";
 import KontaktWorkerCard from "../kontaktworkercard";
 import Image from "next/image";
+import PopoverBar from "../popoverbar";
 
 
 export default function HouseInfo({ house, backgroundImage }) {
@@ -19,7 +20,8 @@ export default function HouseInfo({ house, backgroundImage }) {
     const houseId = house.id;
     const salgNumber = houseId.slice(-4);
 
-    let style;
+
+
 
 
 
@@ -39,6 +41,7 @@ export default function HouseInfo({ house, backgroundImage }) {
                     </button>
                     <div id="popoverhouse" popover="auto" className="m-auto ">
                         <Image className="h-175 " alt="house" src={`https://dinmaegler.up.railway.app/file-bucket${house.images[0].path}`} height={850} width={1620} />
+                        <PopoverBar />
                     </div>
 
                     <button popoverTarget="popoverplan">
@@ -46,6 +49,7 @@ export default function HouseInfo({ house, backgroundImage }) {
                     </button>
                     <div id="popoverplan" popover="auto" className="m-auto ">
                         <Image className="h-175 " alt="house plain" src={`https://dinmaegler.up.railway.app/file-bucket${house.floorplan.path}`} height={850} width={1620} />
+                        <PopoverBar />
                     </div>
 
                     <button popoverTarget="popoverlokation">
@@ -53,6 +57,7 @@ export default function HouseInfo({ house, backgroundImage }) {
                     </button>
                     <div id="popoverlokation" popover="auto" className="m-auto ">
                         <Image src="/lokation-map.png" className="h-175 " alt="house plain" height={850} width={1620} />
+                        <PopoverBar />
                     </div>
 
                     <FaRegHeart className="w-10 h-10 fill-[#7b7b7b]" />

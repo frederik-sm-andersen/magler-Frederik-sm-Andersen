@@ -3,6 +3,7 @@ import BlockSection from "../../components/block-section";
 import Message from "../../components/forms/message";
 import KontaktMethod from "../../components/kontaktmethod";
 import UniBanner from "../../components/unibanner";
+import Image from "next/image";
 
 
 export default function kontaktOs() {
@@ -39,7 +40,7 @@ export default function kontaktOs() {
                 </div>
             </BlockSection>
 
-
+            <Image src="/lokation-map.png" className="h-150 max-w-dvw " alt="house plain" height={500} width={1920} />
         </>
     )
 }

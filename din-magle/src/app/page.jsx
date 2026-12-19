@@ -8,6 +8,8 @@ import { getAmountworkers } from "../data-access-layer/amountworkers";
 import WorkerCard from "../components/workercard";
 import HomeHeroBanner from "../components/homeherobanner";
 import KeepOpdate from "../components/keepopdate";
+import DanskHjem from "../components/danskhjem";
+import DanskHjemUnderPart from "../components/danskhjemunderpart";
 
 const [houses, workers] = await Promise.all([getAmountHomes(), getAmountworkers()])
 
@@ -17,7 +19,12 @@ export default function Home() {
       <HomeHeroBanner backgroundImage={"img"} />
 
       <BlockSection>
-        <h3 className="text-center font-medium text-2xl">Udvalgte Boliger</h3>
+        <DanskHjem />
+        <DanskHjemUnderPart />
+      </BlockSection>
+
+      <BlockSection>
+        <h3 className="text-center font-medium text-3xl text-[#162a41]">Udvalgte Boliger</h3>
         <p className="text-center pb-5">There are many variations of passages of Lorem Ipsum available but the this in majority have suffered alteration in some</p>
 
         <ul className="grid grid-cols-2 gap-10">

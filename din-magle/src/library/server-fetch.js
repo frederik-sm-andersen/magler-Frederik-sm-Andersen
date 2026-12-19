@@ -26,7 +26,7 @@ export default async function serverFetch({ endpoint, method = "GET", body = und
         }),
     });
 
-    console.log("server POST", response);
+    // console.log("server POST", response);
 
     if (!response.ok)
         throw new Error("API_RESPONSE_NOT_OK");
