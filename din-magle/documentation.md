@@ -2,7 +2,15 @@
     email: bensond@gmail.com,
     password: bensond
 
-- url for live webside
+- url for live webside: kan ikke få det til at virke hverken netlify eller vercel gider at samarbejde, 
+    jeg har heller aldrig nogensinde prøvet eller set et next.js projekt blev deployed.
+
+- hvad der mangler 
+    jeg mamgler at lave en like function til at send info til api om hvad for et huse der er liket
+    jeg mangler at lave et gallary på single house page
+    jeg har ikke lavet nogle søge function der virker 
+    faroritter bruger api data fra (https://dinmaegler.up.railway.app/homes) for at kunne style og vis hvordan det vil se ud vis jeg kun får like function til at virke.
+    jeg har ikke brugt ikke nogle map api (som leaflet) fordi jeg løbe ud af tide.
 
 
 ## Tech Stack 
